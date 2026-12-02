@@ -10,7 +10,7 @@ outstanding.
 sh tests/run-argv-tests.sh
 python3 tools/build_blocksds.py --clean --jobs 4
 # Commit source changes before preparing an identified release.
-python3 tools/build_release.py --tag v1.7a-argv.1 --skip-build
+python3 tools/build_release.py --tag v1.8a-argv.1 --skip-build
 ```
 
 The release builder checks a clean source tree and SDK version, then downloads
@@ -37,3 +37,6 @@ Other runtime notices are collected from the exact pinned source archives.
 Retain these notices and distribute matching source alongside executable downloads.
 See README.md for required user-supplied BIOS names and checksums, and
 ARGUMENT_LAUNCH.md for argv behavior and compatibility limits.
+
+The 1.8a merge passes the argv host tests and BlocksDS build. Earlier emulator
+smoke tests do not cover the new SID timing and filter changes.
